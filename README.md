@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Pavitra! 👋
 
-<!--
-**PavitraVaidya-23/PavitraVaidya-23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Engineering Student
 
-Here are some ideas to get you started:
+💻 Aspiring Full-Stack Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a CSE student passionate about web development and building practical projects. Currently, I'm strengthening my JavaScript skills and exploring full-stack development.
+
+### 🚀 About Me
+- 🌱 Currently learning JavaScript and Full-Stack Development
+- 💡 Interested in building useful and user-friendly web applications
+- 🛠️ Learning by building projects and solving coding problems
+- 🎯 Working towards becoming internship-ready
+
+### 🧰 Technologies & Tools
+- HTML
+- CSS
+- JavaScript
+- C
+- Python
+- Git & GitHub
+
+### 📌 Featured Project
+**Student Management System**
+
+A responsive web application built using HTML, CSS and JavaScript.
+
+- Features: Add, view, edit, delete and search student records
+- Data persistence using LocalStorage
+- Form validation
+
+🔗 [Live Demo](https://pavitravaidya-23.github.io/Student-Management-System/)
+
+🔗 [Source Code](https://github.com/pavitravaidya-23/Student-Management-System)
+
+### 📫 Connect With Me
+- [LinkedIn]https://www.linkedin.com/in/pavitra-vaidya-197b07398/
+- [GitHub](https://github.com/pavitravaidya-23)
